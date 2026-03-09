@@ -1,0 +1,15 @@
+Package: myOverbookingApp
+Type: Package
+Title: What the Package Does (Title Case)
+Version: 0.1.0
+Authors@R: person(
+    "Jeremy", "Smith",
+    role = c("aut", "cre"),
+    email = "jeremy.j.smith-1@ou.edu",
+    comment = "M.S. Candidate, Oklahoma University, Class of 2027"
+  )
+Description: More about what it does (maybe more than one line).
+    Continuation lines should be indented.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
