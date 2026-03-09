@@ -13,3 +13,7 @@ Description: More about what it does (maybe more than one line).
 License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
+Imports: shiny
+RoxygenNote: 7.3.3
+URL: https://github.com/jeremyjsmith-1/myOverbookingApp
+BugReports: https://github.com/jeremyjsmith-1/myOverbookingApp/issues
